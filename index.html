@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>IntraLumi | AI Movement Intelligence for Africa</title>
+<meta name="description" content="Your AI + AR Coach in Your Pocket. Correct Form. Prevent Injury. Improve Performance.">
+<link rel="icon" href="logo.jpg">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth}
+html,body{overflow-x:clip;max-width:100%}
+body{font-family:Inter,system-ui,Arial,sans-serif;background:#06182E;color:#fff;font-size:15px}
+body:before{content:"";position:fixed;inset:0;background:linear-gradient(rgba(34,211,238,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(34,211,238,.045) 1px,transparent 1px);background-size:44px 44px;pointer-events:none}
+a{color:inherit;text-decoration:none}.wrap{max-width:1180px;width:100%;margin:auto;padding:0 20px;position:relative}
+header{position:sticky;top:0;z-index:100;background:rgba(6,24,46,.92);backdrop-filter:blur(14px);border-bottom:1px solid rgba(34,211,238,.15)}
+nav{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:11px 0}
+.logo{display:flex;align-items:center;gap:8px;font-size:16px;font-weight:900;letter-spacing:1.5px;white-space:nowrap}
+.logo img{width:27px;height:27px;max-width:27px;border-radius:7px;object-fit:cover;display:block}
+.logo span{background:linear-gradient(90deg,#22D3EE,#2563EB,#7B4DFF);-webkit-background-clip:text;color:transparent}
+.links{display:flex;gap:16px;color:#C7D2E0;font-size:12px;white-space:nowrap}
+.btn{display:inline-block;padding:10px 18px;border-radius:9px;font-weight:800;font-size:13px;background:linear-gradient(90deg,#00C2A8,#22D3EE);color:#04101F;white-space:nowrap}
+.btn2{background:transparent;color:#fff;border:1px solid rgba(34,211,238,.6)}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:44px;align-items:center;padding:42px 0 54px}
+.hero>*,.problemGrid>*,.waitGrid>*{min-width:0}
+.badge{display:inline-block;padding:7px 12px;border:1px solid rgba(0,194,168,.6);border-radius:999px;color:#5EEAD4;font-size:9px;letter-spacing:1.6px;font-weight:800}
+h1{font-size:clamp(31px,5vw,58px);line-height:1.05;letter-spacing:-1.2px;margin:18px 0 16px}
+h1 span,h2 span{background:linear-gradient(90deg,#22D3EE,#2563EB,#7B4DFF);-webkit-background-clip:text;color:transparent}
+.hero p,.sub{color:#B9C7D8;font-size:15px;line-height:1.65}
+.hero .tagline{color:#fff;font-weight:800;font-size:15px;line-height:1.55}
+.hero .tagline span{color:#22D3EE}
+.hero .intro{margin-top:14px;font-size:13px;line-height:1.65;max-width:560px}
+.heroBtns{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
+.heroBtns .btn{padding:12px 20px;border-radius:9px;font-size:13px}
+.phone{max-width:360px;margin:auto;border:2px solid transparent;border-radius:42px;padding:10px;background:#0B1F3A;box-shadow:0 0 60px rgba(34,211,238,.3);position:relative;z-index:2}
+.phone img{width:100%;display:block;border-radius:34px}
+@property --a{syntax:"<angle>";initial-value:0deg;inherits:false}
+.phone:before{content:"";position:absolute;inset:-2px;border-radius:44px;padding:1.5px;background:conic-gradient(from var(--a),transparent 0 84%,rgba(34,211,238,.85) 91%,rgba(0,194,168,.85) 95%,rgba(123,77,255,.85) 98%,transparent 100%);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;animation:borderLight 3s linear infinite;pointer-events:none;z-index:5}
+.marqueeTrack .phone:before{border-radius:30px}
+@keyframes borderLight{to{--a:360deg}}
+.heroVisual{position:relative;max-width:380px;width:100%;margin:auto;padding:56px 52px}
+.heroVisual .phone{max-width:240px}
+.heroVisual .phone:after{content:"";position:absolute;left:12px;right:12px;top:12px;height:42px;border-radius:20px;background:linear-gradient(180deg,transparent,rgba(34,211,238,.16),rgba(0,194,168,.22),transparent);filter:blur(5px);animation:scanInside 3.4s ease-in-out infinite alternate;pointer-events:none;z-index:4}
+@keyframes scanInside{from{top:12px}to{top:calc(100% - 54px)}}
+.heroVisual:before,.heroVisual:after{content:"";position:absolute;border-radius:50%;pointer-events:none}
+.heroVisual:before{inset:2% -6%;border:1.5px solid rgba(34,211,238,.6);transform:rotate(-18deg)}
+.heroVisual:after{inset:10% -14%;border:1.5px solid rgba(123,77,255,.5);transform:rotate(14deg)}
+.floatCard{position:absolute;z-index:6;background:rgba(11,31,58,.9);border:1px solid rgba(34,211,238,.45);border-radius:12px;padding:9px 12px;backdrop-filter:blur(10px)}
+.floatCard small{display:block;color:#B9C7D8;font-size:10px}.floatCard strong{font-size:16px}
+.fc1{top:6px;right:2px}
+.fc2{left:0;top:47%}
+.fc2:after{content:"";display:block;height:3px;border-radius:99px;margin-top:6px;background:linear-gradient(90deg,#22D3EE 92%,rgba(255,255,255,.18) 92%)}
+section{padding:52px 0;scroll-margin-top:64px}
+.eyebrow{color:#22D3EE;font-size:10px;font-weight:900;letter-spacing:2.5px;margin-bottom:10px}
+h2{font-size:clamp(27px,4vw,42px);line-height:1.12;letter-spacing:-.5px;margin-bottom:12px}
+.problemGrid{display:grid;grid-template-columns:.85fr 1.15fr;gap:38px;align-items:start}
+.problemCards{display:grid;gap:12px}
+.pCard{display:flex;gap:14px;background:rgba(255,255,255,.035);border:1px solid rgba(148,197,255,.14);border-radius:14px;padding:17px 18px}
+.pCard .icon{color:#22D3EE;font-size:17px;line-height:1.3}
+.pCard h3{font-size:15px;margin-bottom:5px}.pCard p{color:#B9C7D8;font-size:13px;line-height:1.55}
+.solutionPanel{position:relative;background:linear-gradient(135deg,rgba(37,99,235,.16),rgba(123,77,255,.10));border:1px solid rgba(148,197,255,.13);padding:38px 34px}
+.solutionPanel:before,.solutionPanel:after{content:"";position:absolute;width:34px;height:34px}
+.solutionPanel:before{top:-2px;left:-2px;border-top:2px solid #22D3EE;border-left:2px solid #22D3EE}
+.solutionPanel:after{bottom:-2px;right:-2px;border-bottom:2px solid #7B4DFF;border-right:2px solid #7B4DFF}
+.solutionGrid{display:grid;grid-template-columns:1fr 1fr;gap:36px;align-items:center}
+.solutionGrid p{color:#B9C7D8;font-size:14px;line-height:1.65}.solutionGrid p strong{color:#fff}
+.solutionPoints{display:flex;flex-wrap:wrap;gap:14px 34px;margin-top:30px;font-size:13px;font-weight:600}
+.solutionPoints span:before{content:"› ";color:#22D3EE;font-weight:900}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;margin-top:34px;position:relative}
+.steps:before{content:"";position:absolute;top:15px;left:4%;right:2%;height:2px;background:linear-gradient(90deg,#22D3EE,#2563EB,#7B4DFF)}
+.step{position:relative}
+.step .circle{width:31px;height:31px;border-radius:50%;background:#06182E;border:2px solid #22D3EE;display:grid;place-items:center;font-size:13px;font-weight:800;position:relative;z-index:2;margin-bottom:24px}
+.step:nth-child(2) .circle{border-color:#2563EB}.step:nth-child(3) .circle{border-color:#7B4DFF}
+.step .sIcon{color:#22D3EE;font-size:21px;margin-bottom:10px}
+.step h3{font-size:16px;margin-bottom:7px}.step p{color:#B9C7D8;font-size:13px;line-height:1.6}
+.headRow{display:flex;justify-content:space-between;align-items:start;gap:24px}
+.headRow p{display:block;color:#B9C7D8;font-size:13px;line-height:1.6;max-width:280px;padding-top:6px}
+.marquee{overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;scrollbar-width:none;margin-top:28px}
+.marquee::-webkit-scrollbar{display:none}
+.marqueeTrack{display:flex;gap:16px;width:auto;padding:8px 4px 14px}
+.marqueeTrack>div{width:175px;flex:none;scroll-snap-align:center}
+.marqueeTrack .phone{max-width:100%;border-radius:28px;padding:6px}
+.marqueeTrack .phone img{border-radius:23px}
+.caption{text-align:left;margin-top:14px;color:#B9C7D8;font-size:13px;line-height:1.5}
+.caption strong{color:#fff;font-size:16px}
+.modeRow{display:grid;grid-template-columns:1fr 1.1fr 1.3fr;gap:22px;align-items:start;padding:24px 0}
+.modeRow h3{font-size:18px}.modeRow p{color:#B9C7D8;font-size:13px;line-height:1.6}
+.chips{display:flex;flex-wrap:wrap;gap:7px}
+.chips span{background:rgba(37,99,235,.22);border:1px solid rgba(96,165,250,.25);border-radius:7px;padding:6px 10px;font-size:11px;font-weight:600}
+.mvpBig{position:relative;overflow:hidden;background:linear-gradient(180deg,rgba(255,255,255,.05),rgba(37,99,235,.20));border:1px solid rgba(148,197,255,.18);border-radius:18px;padding:34px 26px;margin-top:26px}
+.mvpBig h3{font-size:20px;margin-bottom:8px}.mvpBig p{color:#B9C7D8;font-size:13px;line-height:1.6;max-width:55%}
+.layers{position:absolute;right:8%;top:50%;width:150px;height:110px;transform:translateY(-50%)}
+.layers i{position:absolute;left:0;width:150px;height:70px;border:1.5px solid #22D3EE;transform:rotateX(62deg) rotateZ(-45deg)}
+.layers i:nth-child(2){top:24px;border-color:#2563EB}.layers i:nth-child(3){top:48px;border-color:#7B4DFF}
+.mvpGrid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:14px}
+.mvpCard{background:rgba(255,255,255,.035);border:1px solid rgba(148,197,255,.16);border-radius:16px;padding:24px}
+.mvpCard .icon{color:#22D3EE;font-size:18px;margin-bottom:42px}
+.mvpCard h3{font-size:16px;margin-bottom:7px}.mvpCard p{color:#B9C7D8;font-size:13px;line-height:1.6}
+.whoGrid{display:grid;grid-template-columns:1fr 1.2fr;gap:36px;align-items:start}
+.whoList{display:grid;gap:26px;font-size:17px;font-weight:700;line-height:1.45}
+.pilot{background:linear-gradient(135deg,rgba(0,194,168,.14),rgba(123,77,255,.14));border:1px solid rgba(34,211,238,.28);border-radius:18px;padding:34px 26px}
+.pilotInner{display:grid;grid-template-columns:1.15fr .85fr;gap:30px;align-items:center}
+.pilot h2{font-size:clamp(24px,4vw,38px);white-space:nowrap}
+.pilot .sub{font-size:13px}
+.pilotGrid{display:grid;grid-template-columns:repeat(5,1fr);gap:8px}
+.pilotGrid i{display:block;width:100%;aspect-ratio:1;border:1.5px solid rgba(34,211,238,.7);border-radius:8px;background:rgba(34,211,238,.05)}
+.pilotGrid i:nth-child(n+11){border-color:rgba(123,77,255,.7)}
+.waitGrid{display:grid;grid-template-columns:.8fr 1.2fr;gap:36px;align-items:start}
+.waitGrid .sub{font-size:13px}
+.formPanel{position:relative;background:rgba(255,255,255,.03);border:1px solid rgba(148,197,255,.13);padding:26px 24px}
+.formPanel:before,.formPanel:after{content:"";position:absolute;width:30px;height:30px}
+.formPanel:before{top:-2px;left:-2px;border-top:2px solid #22D3EE;border-left:2px solid #22D3EE}
+.formPanel:after{bottom:-2px;right:-2px;border-bottom:2px solid #7B4DFF;border-right:2px solid #7B4DFF}
+form{display:grid;grid-template-columns:1fr 1fr;gap:16px 14px}
+.field{min-width:0}
+.field label{display:block;font-size:11px;font-weight:700;margin-bottom:7px}
+.field label span{color:#8FA3B8;font-weight:500}
+.field.full{grid-column:1/-1}
+input,select,textarea{width:100%;min-width:0;padding:12px;border-radius:9px;border:1px solid rgba(34,211,238,.28);background:#0A1E38;color:#fff;font-size:13px}
+form button{grid-column:auto;justify-self:start;border:0;cursor:pointer;padding:13px 34px;border-radius:9px}
+footer{border-top:1px solid rgba(34,211,238,.15);padding:44px 0 26px;color:#B9C7D8;font-size:13px}
+.foot{display:grid;grid-template-columns:1.6fr 1fr 1fr 1.2fr;gap:24px;line-height:2}
+.foot a{word-break:break-all}
+@media(max-width:700px){
+.wrap{padding:0 14px}
+nav{gap:5px}
+.logo{font-size:10px;letter-spacing:.5px;gap:4px}
+.logo img{width:19px;height:19px;max-width:19px}
+.links{gap:5px;font-size:8px}
+nav .btn{padding:6px 7px;font-size:8.5px;border-radius:7px}
+.hero{grid-template-columns:1fr;padding:34px 0 44px;gap:24px}
+.badge{font-size:8px}h1{font-size:31px}
+.hero .tagline{font-size:13px}.hero .intro{font-size:12px;max-width:92%}
+.heroBtns .btn{padding:11px 16px;font-size:12px}
+.heroVisual{padding:52px 48px}
+.fc2{left:-2px}.fc1{right:-2px}
+.problemGrid{grid-template-columns:.8fr 1.2fr;gap:18px}
+.solutionGrid{grid-template-columns:1fr 1fr;gap:20px}.solutionPanel{padding:28px 20px}
+.steps{gap:16px}.step h3{font-size:13px}.step p{font-size:11px}
+.headRow{gap:14px}.headRow h2{font-size:24px}
+.headRow p{font-size:10px;max-width:145px;padding-top:2px}
+.caption{font-size:12px}.caption strong{font-size:14px}
+.modeRow{grid-template-columns:.85fr 1fr 1.25fr;gap:13px;padding:19px 0}
+.modeRow h3{font-size:14px}.modeRow p{font-size:11px}
+.chips span{font-size:9px;padding:5px 7px}
+.mvpBig{padding:28px 20px}.mvpBig p{max-width:58%;font-size:12px}
+.layers{width:105px;right:4%}.layers i{width:105px;height:52px}
+.mvpCard{padding:18px}.mvpCard .icon{margin-bottom:30px}
+.mvpCard h3{font-size:13px}.mvpCard p{font-size:11px}
+.whoGrid{grid-template-columns:.85fr 1.15fr;gap:20px}
+.whoList{font-size:14px;gap:21px}
+.pilot{padding:26px 18px}.pilotInner{gap:18px}
+.pilot h2{font-size:21px}.pilot .sub{font-size:11px}
+.pilot .btn{padding:10px 14px;font-size:11px}
+.pilotGrid{gap:6px}.pilotGrid i{border-radius:6px}
+.waitGrid{grid-template-columns:.68fr 1.32fr;gap:12px}
+.waitGrid h2{font-size:21px}.waitGrid .sub{font-size:11px}
+.formPanel{padding:16px 12px;min-width:0}
+form{gap:11px 8px}
+.field label{font-size:8.5px;line-height:1.35}
+input,select,textarea{padding:9px 8px;font-size:10px}
+.foot{grid-template-columns:1.35fr .85fr 1fr 1.1fr;gap:10px;font-size:10px;line-height:1.9}
+.foot .logo{font-size:10px}
+}
+</style></head><body>
+<header><div class="wrap"><nav>
+<a class="logo" href="#"><img src="logo.jpg" alt="IntraLumi logo">INTRA<span>LUMI</span></a>
+<div class="links"><a href="#problem">Problem</a><a href="#how">How It Works</a><a href="#prototype">Prototype</a><a href="#modes">Modes</a><a href="#pilot">Pilot</a></div>
+<a class="btn" href="#waitlist">Join Waitlist</a></nav></div></header>
+
+<main class="wrap">
+<div class="hero"><div>
+<span class="badge">PROTOTYPE READY • PILOT LAUNCHING SOON</span>
+<h1>AI Movement <span>Intelligence</span> for Africa</h1>
+<p class="tagline">Your AI + AR Coach in Your Pocket.<br><span>Correct Form. Prevent Injury. Improve Performance.</span></p>
+<p class="intro">IntraLumi tracks movement with a phone camera, detects wrong form, and gives instant voice and visual correction. Works offline for low-data schools and clinics.</p>
+<div class="heroBtns"><a class="btn" href="#waitlist">Join the Waitlist →</a><a class="btn btn2" href="#waitlist">Join Pilot Program</a></div>
+</div>
+<div class="heroVisual">
+<div class="floatCard fc1"><small>Performance Score</small><strong>87/100</strong></div>
+<div class="floatCard fc2"><small>Form</small><strong>92%</strong></div>
+<div class="phone"><img src="master.jpg" alt="IntraLumi master homepage"></div>
+</div></div>
+
+<section id="problem"><div class="problemGrid">
+<div><div class="eyebrow">THE PROBLEM</div><h2>Millions move<br>without <span>guidance.</span></h2>
+<p class="sub">Good coaching helps people move safely and improve. Too many never get access to it.</p></div>
+<div class="problemCards">
+<div class="pCard"><div class="icon">◎</div><div><h3>No Coach</h3><p>Millions in Africa train, play sports, and do physiotherapy without a coach.</p></div></div>
+<div class="pCard"><div class="icon">∿</div><div><h3>Wrong Form</h3><p>Poor form leads to injuries, slow progress, and dropout.</p></div></div>
+<div class="pCard"><div class="icon">▭</div><div><h3>Too Expensive</h3><p>Schools, gyms, and clinics cannot afford 1-on-1 coaches or expensive motion labs.</p></div></div>
+</div></div></section>
+
+<section><div class="solutionPanel">
+<div class="eyebrow">THE SOLUTION</div>
+<div class="solutionGrid">
+<h2>IntraLumi is an<br><span>AI + AR coach</span><br>on a phone.</h2>
+<p>Point the phone camera and the app shows a <strong>3D body</strong>, <strong>tracks movement in real time</strong>, and <strong>detects wrong form</strong> as it happens.</p>
+</div>
+<div class="solutionPoints"><span>Instant voice and visual correction</span><span>Performance Score after each session</span><span>Works offline</span></div>
+</div></section>
+
+<section id="how"><div class="eyebrow" style="font-size:13px">HOW IT WORKS</div>
+<div class="steps">
+<div class="step"><div class="circle">1</div><div class="sIcon">▣</div><h3>Point Your Camera</h3><p>Open IntraLumi and aim the phone at the person who is moving.</p></div>
+<div class="step"><div class="circle">2</div><div class="sIcon">⬡</div><h3>Get 3D Tracking</h3><p>The app shows a 3D body and follows the movement in real time.</p></div>
+<div class="step"><div class="circle">3</div><div class="sIcon">||||</div><h3>Get Instant Correction</h3><p>Voice and visual cues show what to fix while the exercise is still under way.</p></div>
+</div></section>
+
+<section id="prototype"><div class="eyebrow">PROTOTYPE</div><div class="headRow">
+<h2>One App, <span>Three Modes</span></h2>
+<p>Screens from the IntraLumi prototype, shown with sample data.</p></div>
+<div class="marquee"><div class="marqueeTrack">
+<div><div class="phone"><img src="sport.jpg" alt="Sport Mode"></div><p class="caption"><strong>Sport Mode</strong><br>For athletes and coaches</p></div>
+<div><div class="phone"><img src="clinical.jpg" alt="Clinical Mode"></div><p class="caption"><strong>Clinical Mode</strong><br>For physiotherapists and patients</p></div>
+<div><div class="phone"><img src="education.jpg" alt="Education Mode"></div><p class="caption"><strong>Education Mode</strong><br>For students and teachers learning 3D anatomy</p></div>
+</div></div></section>
+
+<section id="modes"><div class="eyebrow">MODES</div><h2>Inside each mode</h2>
+<div class="modeRow"><h3>Sport Mode</h3><p>Train with a live session, then see your score and form at a glance.</p>
+<div class="chips"><span>Live Session</span><span>Today Score</span><span>Team</span><span>Reports</span><span>Offline Packs</span></div></div>
+<div class="modeRow"><h3>Clinical Mode</h3><p>Assess movement, guide rehabilitation, and track each patient's recovery.</p>
+<div class="chips"><span>Range of Motion</span><span>Pain Assessment</span><span>Rehab Exercises</span><span>Patient Reports</span></div></div>
+<div class="modeRow"><h3>Education Mode</h3><p>Explore the body in 3D and AR, then test what you have learned.</p>
+<div class="chips"><span>3D Anatomy</span><span>Muscle Groups</span><span>Quiz</span><span>AR View</span></div></div>
+</section>
+
+<section><div class="eyebrow">MVP FEATURES</div><h2>Five features in the <span>MVP</span></h2>
+<div class="mvpBig"><h3>3D Anatomical Models</h3>
+<p>See the body in layers and understand which structures each movement uses.</p>
+<div class="layers"><i></i><i></i><i></i></div></div>
+<div class="mvpGrid">
+<div class="mvpCard"><div class="icon">⌗</div><h3>Real-Time AR Tracking</h3><p>Follows movement through the phone camera as it happens.</p></div>
+<div class="mvpCard"><div class="icon">☰</div><h3>Exercise Library</h3><p>Guided exercises for training, rehabilitation, and learning.</p></div>
+<div class="mvpCard"><div class="icon">⌁</div><h3>Performance Score</h3><p>A clear score out of 100 after each session.</p></div>
+<div class="mvpCard"><div class="icon">↓</div><h3>Offline Mode</h3><p>Keeps working in low-data schools and clinics.</p></div>
+</div></section>
+
+<section><div class="whoGrid">
+<div><div class="eyebrow" style="font-size:13px">WHO IT IS FOR</div></div>
+<div class="whoList">
+<div>Sports schools and academies</div>
+<div>Gyms and fitness coaches</div>
+<div>Physiotherapy clinics and hospitals</div>
+<div>Universities teaching anatomy and physiotherapy</div>
+</div></div></section>
+
+<section id="pilot"><div class="pilot"><div class="pilotInner">
+<div><div class="eyebrow">PILOT</div><h2>Prototype Ready.<br><span>Launching Soon.</span></h2>
+<p class="sub">Now accepting 20 pilot institutions in Nigeria.</p><br>
+<a class="btn" href="#waitlist">Join Pilot Program →</a></div>
+<div class="pilotGrid">
+<i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+<i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+</div></div></div></section>
+
+<section id="waitlist"><div class="waitGrid">
+<div><div class="eyebrow">WAITLIST</div><h2>Join the <span>Waitlist</span></h2>
+<p class="sub"><strong style="color:#fff">Be first to try IntraLumi. Pilot institutions get priority access.</strong></p><br>
+<p class="sub">For more information or enquiries:<br><a href="mailto:intralumi@gmail.com" style="color:#22D3EE;text-decoration:underline">intralumi@gmail.com</a></p></div>
+<div class="formPanel">
+<form action="https://formsubmit.co/intralumi@gmail.com" method="POST">
+<input type="hidden" name="_subject" value="New IntraLumi Waitlist Signup">
+<div class="field"><label>Full Name</label><input name="Full Name" required></div>
+<div class="field"><label>Email</label><input type="email" name="Email" required></div>
+<div class="field"><label>I am a</label><select name="I am a" required><option value="">Select one</option><option>Athlete</option><option>Coach</option><option>Physiotherapist</option><option>Patient</option><option>Student</option><option>Teacher</option><option>Clinic/Hospital</option><option>School/Academy</option><option>Gym</option><option>Other</option></select></div>
+<div class="field"><label>Phone/WhatsApp</label><input name="Phone/WhatsApp" required></div>
+<div class="field"><label>School/Clinic/Gym <span>(optional)</span></label><input name="School/Clinic/Gym"></div>
+<div class="field"><label>Interest</label><select name="Interest" required><option value="">Select</option><option>Sport Mode</option><option>Clinical Mode</option><option>Education Mode</option><option>All Modes</option></select></div>
+<div class="field full"><label>Message <span>(optional)</span></label><textarea name="Message" rows="4"></textarea></div>
+<button class="btn" type="submit">Join Waitlist</button>
+</form></div></div></section></main>
+
+<footer><div class="wrap"><div class="foot">
+<div><div class="logo"><img src="logo.jpg" alt="IntraLumi logo">INTRA<span>LUMI</span></div><p>Your AI + AR Coach In Your Pocket.</p></div>
+<div><strong style="color:#fff">Product</strong><br>Sport Mode<br>Clinical Mode<br>Education Mode<br>Offline Mode</div>
+<div><strong style="color:#fff">Built For</strong><br>Athletes<br>Coaches<br>Physiotherapists<br>Students<br>Clinics</div>
+<div><strong style="color:#fff">Contact</strong><br><a href="mailto:intralumi@gmail.com">intralumi@gmail.com</a><br><a href="#waitlist">Join Waitlist</a><br><a href="#waitlist">Join Pilot Program</a></div>
+</div><p style="margin-top:28px">© 2026 IntraLumi by StandaveTech. All rights reserved.</p></div></footer>
+</body></html>
