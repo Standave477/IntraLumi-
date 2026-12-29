@@ -2,7 +2,7 @@
 
 AI + AR Movement Intelligence, right from your phone.
 
-**Website:** https://intralumi.com.ng
+**Website:** https://www.intralumi.com.ng
 
 ## About
 
@@ -27,4 +27,4 @@ IntraLumi is an AI + AR coach that uses your phone camera to correct exercise fo
 
 ## Contact
 
-Visit https://intralumi.com.ng to learn more or get in touch.
+Visit https://www.intralumi.com.ng to learn more or get in touch.
