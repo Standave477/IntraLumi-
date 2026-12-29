@@ -6,7 +6,7 @@ AI + AR Movement Intelligence, right from your phone.
 
 ## About
 
-IntraLumi is an AI + AR coach that uses your phone camera to correct exercise form in real time, help prevent injury, and support anatomy learning. It is built for schools and clinics in Nigeria and across Africa, and it works offline.
+IntraLumi is an AI + AR coach that uses your phone camera to correct exercise form in real time, help prevent injury, and support anatomy learning. It is built for sport, clinics, and education in Nigeria and across Africa, and it works offline.
 
 ## What It Does
 
@@ -14,7 +14,7 @@ IntraLumi is an AI + AR coach that uses your phone camera to correct exercise fo
 - See your muscles in AR while you move
 - Injury prevention through correct movement
 - Works offline, no special equipment needed
-- Built for schools, clinics, fitness, and rehabilitation
+- Built for sport, clinics, education, fitness, and rehabilitation
 
 ## Focus Areas
 
