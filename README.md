@@ -1,12 +1,20 @@
 # IntraLumi
 
-Official website of IntraLumi.
+AI + AR Movement Intelligence, right from your phone.
 
 **Website:** https://intralumi.com.ng
 
 ## About
 
-IntraLumi focuses on health, anatomy learning, fitness, sports, rehabilitation, and clinical education in Africa.
+IntraLumi is an AI + AR coach that uses your phone camera to correct exercise form in real time, help prevent injury, and support anatomy learning. It is built for schools and clinics in Nigeria and across Africa, and it works offline.
+
+## What It Does
+
+- Real-time form correction using a phone camera
+- See your muscles in AR while you move
+- Injury prevention through correct movement
+- Works offline, no special equipment needed
+- Built for schools, clinics, fitness, and rehabilitation
 
 ## Focus Areas
 
